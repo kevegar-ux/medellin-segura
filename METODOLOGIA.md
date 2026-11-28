@@ -1,11 +1,17 @@
 # Medellín Segura — preparación de datos
 
-Fuentes: MEData (https://medata.app.medellin.gov.co/node/16764) y servicio geográfico de la Secretaría de Educación de Medellín (https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1). Archivos descargados por el equipo y entregados al chat. Licencias de ambas fuentes pendientes de confirmación antes de publicación.
+Fuentes: MEData (https://medata.app.medellin.gov.co/node/16764) y servicio geográfico de la Secretaría de Educación de Medellín (https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1). Archivos descargados por el equipo y entregados al chat. 
+
+## Fuentes, atribución y reutilización
+- [MEData — Hurto a persona](https://medata.app.medellin.gov.co/node/16764), Alcaldía de Medellín / SISC. La ficha consultada declara [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es); se aplica esta licencia a los agregados derivados de hurtos. Último hecho del archivo: 30/11/2023; periodo geográfico analizado: 2017–2022. Modificaciones: selección temporal, validación de coordenadas, cálculo de distancias y agregación.
+- [Ficha de la capa educativa](https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1/iteminfo), Alcaldía de Medellín, Secretaría de Educación. Información educativa de 2024, consultada el 27/11/2026. Permite compartir y adaptar con atribución, conservación del licenciamiento e indicación de cambios. No especifica nombre ni versión exacta de licencia; se mantienen sus condiciones sin asignarle una licencia distinta. Modificaciones: selección de cuatro puntos de referencia institucionales; se añade por separado Robledo desde el mapa enlazado por la UNAL.
+- Los archivos originales no se redistribuyen. Véase README.md para fuentes, créditos y alcance.
 
 ## Reproducir
 1. Instalar Python 3, pandas y numpy (`python -m pip install pandas numpy`).
-2. Colocar los dos archivos originales junto al script.
-3. Ejecutar `python preparar_datos.py hurto_a_persona.csv "CODIGO DE TI.txt"`.
+2. Conservar los archivos originales fuera del repositorio.
+3. Desde la raíz del proyecto ejecutar `python scripts/preparar_datos.py /ruta/hurto_a_persona.csv "/ruta/CODIGO DE TI.txt" --salida data/datos_agregados.json`.
+4. Ejecutar `npm run build` y `npm test`.
 
 ## Decisiones
 - Periodo: 2017–2022, seis años completos con alta cobertura de coordenadas. 2023 se excluye por ausencia total de coordenadas.
