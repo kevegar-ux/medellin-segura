@@ -1,0 +1,13 @@
+{
+  "name": "medellin-segura",
+  "version": "0.1.1",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build": "node scripts/actualizar_respaldo.js",
+    "test": "node scripts/pruebas.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "periodo": {
+    "desde": 2017,
+    "hasta": 2022
+  },
+  "fuente_hurtos": "https://medata.app.medellin.gov.co/node/16764",
+  "fuente_sedes": "https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1",
+  "ultimo_hecho_en_archivo": "2023-11-30 23:30:00",
+  "registros_originales": 326489,
+  "sin_coordenadas": 41944,
+  "fuera_caja_plausible": 114,
+  "filas_identicas_adicionales": 22751,
+  "registros_periodo": 210889,
+  "registros_periodo_plausibles": 210868,
+  "cobertura_anual": [
+    {
+      "anio": 2003,
+      "registros": 5486,
+      "con_coordenadas": 3864,
+      "coordenadas_plausibles": 3864
+    },
+    {
+      "anio": 2004,
+      "registros": 5600,
+      "con_coordenadas": 4248,
+      "coordenadas_plausibles": 4248
+    },
+    {
+      "anio": 2005,
+      "registros": 6888,
+      "con_coordenadas": 5236,
+      "coordenadas_plausibles": 5236
+    },
+    {
+      "anio": 2006,
+      "registros": 4399,
+      "con_coordenadas": 3097,
+      "coordenadas_plausibles": 3097
+    },
+    {
+      "anio": 2007,
+      "registros": 3487,
+      "con_coordenadas": 2355,
+      "coordenadas_plausibles": 2355
+    },
+    {
+      "anio": 2008,
+      "registros": 5166,
+      "con_coordenadas": 3614,
+      "coordenadas_plausibles": 3614
+    },
+    {
+      "anio": 2009,
+      "registros": 4384,
+      "con_coordenadas": 3050,
+      "coordenadas_plausibles": 3050
+    },
+    {
+      "anio": 2010,
+      "registros": 3310,
+      "con_coordenadas": 2330,
+      "coordenadas_plausibles": 2330
+    },
+    {
+      "anio": 2011,
+      "registros": 1894,
+      "con_coordenadas": 1375,
+      "coordenadas_plausibles": 1375
+    },
+    {
+      "anio": 2012,
+      "registros": 3568,
+      "con_coordenadas": 2299,
+      "coordenadas_plausibles": 2299
+    },
+    {
+      "anio": 2013,
+      "registros": 5908,
+      "con_coordenadas": 4391,
+      "coordenadas_plausibles": 4391
+    },
+    {
+      "anio": 2014,
+      "registros": 7719,
+      "con_coordenadas": 7719,
+      "coordenadas_plausibles": 7719
+    },
+    {
+      "anio": 2015,
+      "registros": 12051,
+      "con_coordenadas": 12051,
+      "coordenadas_plausibles": 12010
+    },
+    {
+      "anio": 2016,
+      "registros": 18034,
+      "con_coordenadas": 18034,
+      "coordenadas_plausibles": 17975
+    },
+    {
+      "anio": 2017,
+      "registros": 26307,
+      "con_coordenadas": 26307,
+      "coordenadas_plausibles": 26305
+    },
+    {
+      "anio": 2018,
+      "registros": 37652,
+      "con_coordenadas": 37652,
+      "coordenadas_plausibles": 37651
+    },
+    {
+      "anio": 2019,
+      "registros": 45502,
+      "con_coordenadas": 45502,
+      "coordenadas_plausibles": 45502
+    },
+    {
+      "anio": 2020,
+      "registros": 27639,
+      "con_coordenadas": 27639,
+      "coordenadas_plausibles": 27639
+    },
+    {
+      "anio": 2021,
+      "registros": 34650,
+      "con_coordenadas": 34650,
+      "coordenadas_plausibles": 34650
+    },
+    {
+      "anio": 2022,
+      "registros": 39139,
+      "con_coordenadas": 39132,
+      "coordenadas_plausibles": 39121
+    },
+    {
+      "anio": 2023,
+      "registros": 27706,
+      "con_coordenadas": 0,
+      "coordenadas_plausibles": 0
+    }
+  ],
+  "sedes": [
+    {
+      "id": 1,
+      "nombre": "UNAL – El Volador",
+      "nombre_fuente": "Universidad Nacional De Colombia",
+      "latitud": 6.26141993,
+      "longitud": -75.57968378,
+      "direccion": "CR 65 59a 110 ",
+      "barrio": "Universidad Nacional",
+      "comuna": "Robledo",
+      "fuente": "https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1",
+      "series": [
+        {
+          "radio_m": 250,
+          "anio": 2017,
+          "registros": 22,
+          "sin_filas_identicas": 21
+        },
+        {
+          "radio_m": 250,
+          "anio": 2018,
+          "registros": 49,
+          "sin_filas_identicas": 47
+        },
+        {
+          "radio_m": 250,
+          "anio": 2019,
+          "registros": 50,
+          "sin_filas_identicas": 50
+        },
+        {
+          "radio_m": 250,
+          "anio": 2020,
+          "registros": 40,
+          "sin_filas_identicas": 40
+        },
+        {
+          "radio_m": 250,
+          "anio": 2021,
+          "registros": 68,
+          "sin_filas_identicas": 66
+        },
+        {
+          "radio_m": 250,
+          "anio": 2022,
+          "registros": 36,
+          "sin_filas_identicas": 35
+        },
+        {
+          "radio_m": 500,
+          "anio": 2017,
+          "registros": 99,
+          "sin_filas_identicas": 97
+        },
+        {
+          "radio_m": 500,
+          "anio": 2018,
+          "registros": 191,
+          "sin_filas_identicas": 178
+        },
+        {
+          "radio_m": 500,
+          "anio": 2019,
+          "registros": 143,
+          "sin_filas_identicas": 137
+        },
+        {
+          "radio_m": 500,
+          "anio": 2020,
+          "registros": 121,
+          "sin_filas_identicas": 116
+        },
+        {
+          "radio_m": 500,
+          "anio": 2021,
+          "registros": 126,
+          "sin_filas_identicas": 124
+        },
+        {
+          "radio_m": 500,
+          "anio": 2022,
+          "registros": 112,
+          "sin_filas_identicas": 111
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2017,
+          "registros": 1146,
+          "sin_filas_identicas": 1104
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2018,
+          "registros": 1509,
+          "sin_filas_identicas": 1446
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2019,
+          "registros": 1933,
+          "sin_filas_identicas": 1854
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2020,
+          "registros": 979,
+          "sin_filas_identicas": 937
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2021,
+          "registros": 1038,
+          "sin_filas_identicas": 998
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2022,
+          "registros": 1244,
+          "sin_filas_identicas": 1211
+        }
+      ]
+    },
+    {
+      "id": 11021,
+      "nombre": "UNAL – Robledo (Facultad de Minas)",
+      "nombre_fuente": "Universidad Nacional de Colombia – Facultad de Minas",
+      "latitud": 6.2740505,
+      "longitud": -75.5925706,
+      "direccion": "Carrera 80 # 65-223",
+      "barrio": "Facultad de Minas",
+      "comuna": "Robledo",
+      "fuente": "https://minas.medellin.unal.edu.co/",
+      "series": [
+        {
+          "radio_m": 250,
+          "anio": 2017,
+          "registros": 81,
+          "sin_filas_identicas": 81
+        },
+        {
+          "radio_m": 250,
+          "anio": 2018,
+          "registros": 127,
+          "sin_filas_identicas": 122
+        },
+        {
+          "radio_m": 250,
+          "anio": 2019,
+          "registros": 133,
+          "sin_filas_identicas": 128
+        },
+        {
+          "radio_m": 250,
+          "anio": 2020,
+          "registros": 86,
+          "sin_filas_identicas": 82
+        },
+        {
+          "radio_m": 250,
+          "anio": 2021,
+          "registros": 106,
+          "sin_filas_identicas": 99
+        },
+        {
+          "radio_m": 250,
+          "anio": 2022,
+          "registros": 92,
+          "sin_filas_identicas": 89
+        },
+        {
+          "radio_m": 500,
+          "anio": 2017,
+          "registros": 181,
+          "sin_filas_identicas": 181
+        },
+        {
+          "radio_m": 500,
+          "anio": 2018,
+          "registros": 296,
+          "sin_filas_identicas": 284
+        },
+        {
+          "radio_m": 500,
+          "anio": 2019,
+          "registros": 265,
+          "sin_filas_identicas": 255
+        },
+        {
+          "radio_m": 500,
+          "anio": 2020,
+          "registros": 232,
+          "sin_filas_identicas": 223
+        },
+        {
+          "radio_m": 500,
+          "anio": 2021,
+          "registros": 225,
+          "sin_filas_identicas": 215
+        },
+        {
+          "radio_m": 500,
+          "anio": 2022,
+          "registros": 234,
+          "sin_filas_identicas": 225
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2017,
+          "registros": 511,
+          "sin_filas_identicas": 502
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2018,
+          "registros": 784,
+          "sin_filas_identicas": 749
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2019,
+          "registros": 964,
+          "sin_filas_identicas": 928
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2020,
+          "registros": 703,
+          "sin_filas_identicas": 679
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2021,
+          "registros": 862,
+          "sin_filas_identicas": 823
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2022,
+          "registros": 865,
+          "sin_filas_identicas": 839
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Universidad de Antioquia",
+      "nombre_fuente": "Universidad De Antioquia",
+      "latitud": 6.26838803,
+      "longitud": -75.56753284,
+      "direccion": "Calle 67 No. 53 108",
+      "barrio": "Universidad de Antioquia",
+      "comuna": "Aranjuez",
+      "fuente": "https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1",
+      "series": [
+        {
+          "radio_m": 250,
+          "anio": 2017,
+          "registros": 181,
+          "sin_filas_identicas": 180
+        },
+        {
+          "radio_m": 250,
+          "anio": 2018,
+          "registros": 198,
+          "sin_filas_identicas": 196
+        },
+        {
+          "radio_m": 250,
+          "anio": 2019,
+          "registros": 365,
+          "sin_filas_identicas": 358
+        },
+        {
+          "radio_m": 250,
+          "anio": 2020,
+          "registros": 89,
+          "sin_filas_identicas": 86
+        },
+        {
+          "radio_m": 250,
+          "anio": 2021,
+          "registros": 115,
+          "sin_filas_identicas": 104
+        },
+        {
+          "radio_m": 250,
+          "anio": 2022,
+          "registros": 88,
+          "sin_filas_identicas": 87
+        },
+        {
+          "radio_m": 500,
+          "anio": 2017,
+          "registros": 465,
+          "sin_filas_identicas": 458
+        },
+        {
+          "radio_m": 500,
+          "anio": 2018,
+          "registros": 726,
+          "sin_filas_identicas": 696
+        },
+        {
+          "radio_m": 500,
+          "anio": 2019,
+          "registros": 1112,
+          "sin_filas_identicas": 1076
+        },
+        {
+          "radio_m": 500,
+          "anio": 2020,
+          "registros": 409,
+          "sin_filas_identicas": 397
+        },
+        {
+          "radio_m": 500,
+          "anio": 2021,
+          "registros": 418,
+          "sin_filas_identicas": 400
+        },
+        {
+          "radio_m": 500,
+          "anio": 2022,
+          "registros": 516,
+          "sin_filas_identicas": 505
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2017,
+          "registros": 1381,
+          "sin_filas_identicas": 1359
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2018,
+          "registros": 2134,
+          "sin_filas_identicas": 2062
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2019,
+          "registros": 2870,
+          "sin_filas_identicas": 2776
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2020,
+          "registros": 1414,
+          "sin_filas_identicas": 1378
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2021,
+          "registros": 1439,
+          "sin_filas_identicas": 1394
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2022,
+          "registros": 1832,
+          "sin_filas_identicas": 1785
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "UPB",
+      "nombre_fuente": "Universidad Pontificia Bolivariana",
+      "latitud": 6.2444029,
+      "longitud": -75.5893675,
+      "direccion": "Circular 1 70 01",
+      "barrio": "U.P.B",
+      "comuna": "Laureles Estadio",
+      "fuente": "https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1",
+      "series": [
+        {
+          "radio_m": 250,
+          "anio": 2017,
+          "registros": 94,
+          "sin_filas_identicas": 91
+        },
+        {
+          "radio_m": 250,
+          "anio": 2018,
+          "registros": 233,
+          "sin_filas_identicas": 224
+        },
+        {
+          "radio_m": 250,
+          "anio": 2019,
+          "registros": 371,
+          "sin_filas_identicas": 346
+        },
+        {
+          "radio_m": 250,
+          "anio": 2020,
+          "registros": 97,
+          "sin_filas_identicas": 94
+        },
+        {
+          "radio_m": 250,
+          "anio": 2021,
+          "registros": 139,
+          "sin_filas_identicas": 132
+        },
+        {
+          "radio_m": 250,
+          "anio": 2022,
+          "registros": 293,
+          "sin_filas_identicas": 276
+        },
+        {
+          "radio_m": 500,
+          "anio": 2017,
+          "registros": 367,
+          "sin_filas_identicas": 354
+        },
+        {
+          "radio_m": 500,
+          "anio": 2018,
+          "registros": 757,
+          "sin_filas_identicas": 709
+        },
+        {
+          "radio_m": 500,
+          "anio": 2019,
+          "registros": 1071,
+          "sin_filas_identicas": 1013
+        },
+        {
+          "radio_m": 500,
+          "anio": 2020,
+          "registros": 341,
+          "sin_filas_identicas": 333
+        },
+        {
+          "radio_m": 500,
+          "anio": 2021,
+          "registros": 645,
+          "sin_filas_identicas": 610
+        },
+        {
+          "radio_m": 500,
+          "anio": 2022,
+          "registros": 878,
+          "sin_filas_identicas": 830
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2017,
+          "registros": 1669,
+          "sin_filas_identicas": 1599
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2018,
+          "registros": 2685,
+          "sin_filas_identicas": 2536
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2019,
+          "registros": 3109,
+          "sin_filas_identicas": 2937
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2020,
+          "registros": 1311,
+          "sin_filas_identicas": 1249
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2021,
+          "registros": 2068,
+          "sin_filas_identicas": 1953
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2022,
+          "registros": 2481,
+          "sin_filas_identicas": 2364
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "EAFIT",
+      "nombre_fuente": "Universidad Eafit",
+      "latitud": 6.19882382,
+      "longitud": -75.5787223,
+      "direccion": "CR 49 numero 7 sur 50 ",
+      "barrio": "La Aguacatala",
+      "comuna": "El Poblado",
+      "fuente": "https://www.medellin.gov.co/servidormapas/rest/services/educacion/VC_Sedes_Instituciones/MapServer/1",
+      "series": [
+        {
+          "radio_m": 250,
+          "anio": 2017,
+          "registros": 55,
+          "sin_filas_identicas": 50
+        },
+        {
+          "radio_m": 250,
+          "anio": 2018,
+          "registros": 119,
+          "sin_filas_identicas": 115
+        },
+        {
+          "radio_m": 250,
+          "anio": 2019,
+          "registros": 122,
+          "sin_filas_identicas": 118
+        },
+        {
+          "radio_m": 250,
+          "anio": 2020,
+          "registros": 42,
+          "sin_filas_identicas": 42
+        },
+        {
+          "radio_m": 250,
+          "anio": 2021,
+          "registros": 79,
+          "sin_filas_identicas": 72
+        },
+        {
+          "radio_m": 250,
+          "anio": 2022,
+          "registros": 141,
+          "sin_filas_identicas": 126
+        },
+        {
+          "radio_m": 500,
+          "anio": 2017,
+          "registros": 198,
+          "sin_filas_identicas": 191
+        },
+        {
+          "radio_m": 500,
+          "anio": 2018,
+          "registros": 391,
+          "sin_filas_identicas": 375
+        },
+        {
+          "radio_m": 500,
+          "anio": 2019,
+          "registros": 339,
+          "sin_filas_identicas": 331
+        },
+        {
+          "radio_m": 500,
+          "anio": 2020,
+          "registros": 215,
+          "sin_filas_identicas": 211
+        },
+        {
+          "radio_m": 500,
+          "anio": 2021,
+          "registros": 317,
+          "sin_filas_identicas": 299
+        },
+        {
+          "radio_m": 500,
+          "anio": 2022,
+          "registros": 439,
+          "sin_filas_identicas": 411
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2017,
+          "registros": 711,
+          "sin_filas_identicas": 680
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2018,
+          "registros": 1323,
+          "sin_filas_identicas": 1229
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2019,
+          "registros": 1299,
+          "sin_filas_identicas": 1226
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2020,
+          "registros": 677,
+          "sin_filas_identicas": 654
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2021,
+          "registros": 1029,
+          "sin_filas_identicas": 972
+        },
+        {
+          "radio_m": 1000,
+          "anio": 2022,
+          "registros": 1131,
+          "sin_filas_identicas": 1074
+        }
+      ]
+    }
+  ]
+}

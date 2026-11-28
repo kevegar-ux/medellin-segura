@@ -1,0 +1,6 @@
+node_modules/
+.vercel/
+.env*
+*.csv
+CODIGO DE TI.txt
+__pycache__/
